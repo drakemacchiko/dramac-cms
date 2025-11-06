@@ -1,0 +1,22 @@
+# Laravel
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/.env
+/.idea
+/.vscode
+/.phpunit.result.cache
+/.husky
+/.cache
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Composer
+composer.lock
+
+# npm
+package-lock.json
+yarn.lock
